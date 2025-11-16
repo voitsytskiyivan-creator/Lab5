@@ -1,0 +1,5 @@
+numbers = list(map(int, input("Введіть список чисел через пробіл: ").split()))
+k = int(input("Введіть число k (індекс): "))
+c = int(input("Введіть число c: "))
+numbers.insert(k, c)
+print("Оновлений список чисел:", *numbers)
